@@ -1,0 +1,13 @@
+/* Tailwind v4: theme tokens + utilities only. The design system in styles.css supplies its own reset. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@theme {
+  --color-midnight: #101b30;
+  --color-electric: #2563eb;
+  --color-softgrey: #f3f6fa;
+  --font-display: 'Outfit Variable', 'Geist Variable', system-ui, sans-serif;
+  --font-sans: 'Geist Variable', system-ui, sans-serif;
+  --font-brand: 'Michroma', 'Outfit Variable', system-ui, sans-serif;
+}

@@ -10,8 +10,6 @@ const About = lazy(() => import('./pages/About'))
 const Services = lazy(() => import('./pages/Services'))
 const ServiceDetail = lazy(() => import('./pages/ServiceDetail'))
 const Products = lazy(() => import('./pages/Products'))
-const WaterOWater = lazy(() => import('./pages/WaterOWater'))
-const FyneerFlow = lazy(() => import('./pages/FyneerFlow'))
 const Projects = lazy(() => import('./pages/Projects'))
 const Contact = lazy(() => import('./pages/Contact'))
 const Privacy = lazy(() => import('./pages/Privacy'))
@@ -29,8 +27,6 @@ export default function App() {
             <Route path="services" element={<Services />} />
             <Route path="services/:slug" element={<ServiceDetail />} />
             <Route path="products" element={<Products />} />
-            <Route path="products/water-o-water" element={<WaterOWater />} />
-            <Route path="products/fyneerflow" element={<FyneerFlow />} />
             <Route path="projects" element={<Projects />} />
             <Route path="contact" element={<Contact />} />
             <Route path="privacy-policy" element={<Privacy />} />

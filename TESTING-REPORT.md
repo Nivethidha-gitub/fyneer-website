@@ -21,3 +21,14 @@ Do these on the preview deployment before switching DNS.
 - FyneerFlow is a marketing page (hero, problems, five feature sections with sample-data screens, how it works, who it is for, request-a-demo CTA to /contact?topic=FyneerFlow). Water'O'Water gained a per-role benefits section.
 - Checked at 1360, 820 and 390 px: no horizontal scroll, no console errors, production build passes.
 - No `.php` files or PHP code in the project.
+
+## Unified deployment (main site + two product websites)
+Tested on the combined `dist/` served like Vercel (folder index pages, 404.html):
+- Products menu on the main site (desktop and mobile) opens Water'O'Water and FyneerFlow; footer and Products page links work.
+- Every navigation link, Login, Download/Get started button and the logo work inside each product website, including a deep-link reload.
+- The "Fyneer Technologies" bar returns to the main site; "All products" and the other product link work.
+- Unknown product URLs show the Fyneer 404 page with status 404.
+- 20 routes at 1360, 820 and 390 px: one H1 each, no horizontal scroll, no console errors, no failed requests.
+- Sitemap lists 33 URLs (main site plus both products); canonical, Open Graph and JSON-LD use the `fyneer.com/products/...` addresses.
+- No PHP files or PHP code anywhere.
+Not tested: the real Vercel deployment and domain.

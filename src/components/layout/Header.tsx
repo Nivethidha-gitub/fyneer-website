@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { SiteLink } from '../ui/SiteLink'
 import { motion } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, ChevronDown, Mail, Menu, Phone, X } from 'lucide-react'
 import { Logo } from '../Logo'
@@ -27,10 +28,10 @@ function MegaMenu({ id, label, to, items, all, open, setOpen, cols }: { id: Menu
           <ul>
             {items.map((it) => (
               <li key={it.to}>
-                <Link to={it.to} onClick={() => setOpen(false)}>
+                <SiteLink to={it.to} onClick={() => setOpen(false)}>
                   <span className="mi"><it.icon size={19} strokeWidth={1.7} aria-hidden="true" /></span>
                   <span className="mt"><b>{it.label}</b><small>{it.desc}</small></span>
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -48,7 +49,7 @@ function MobileGroup({ label, items, all, open, onToggle, onNavigate }: { label:
       {open && (
         <ul>
           <li><Link to={all.to} onClick={onNavigate}>{all.label}</Link></li>
-          {items.map((it) => <li key={it.to}><Link to={it.to} onClick={onNavigate}>{it.label}</Link></li>)}
+          {items.map((it) => <li key={it.to}><SiteLink to={it.to} onClick={onNavigate}>{it.label}</SiteLink></li>)}
         </ul>
       )}
     </div>

@@ -1,5 +1,21 @@
 # Deployment (Vercel)
 
+## One website, three parts
+One repository and one deployment serve the whole Fyneer domain:
+
+| Part | Folder | Address |
+|---|---|---|
+| Fyneer Technologies (main site) | `src/` | `/` |
+| Water'O'Water product website | `products/water-o-water/` | `/products/water-o-water/` |
+| FyneerFlow product website | `products/fyneerflow/` | `/products/fyneerflow/` |
+
+Each product website is its own React + TypeScript app with its own branding, navigation, pages and styles. `npm run build` builds the main site, then both products into the same `dist/` folder, and merges all pages into one `sitemap.xml`. The Products menu, footer and Products page on the main site open the product websites with a normal page load; every product page has a "Fyneer Technologies" bar that links back.
+Local work: `npm run dev` (main site), `npm run dev:wow`, `npm run dev:flow` (open `http://localhost:5173/products/water-o-water/` or `/products/fyneerflow/`).
+Product settings (store links, login links, features, FAQ) are in `products/<name>/src/config/site.ts` and `src/data/content.ts`. Their READMEs' placeholder rules still apply: empty links show clear placeholders, never fake links.
+Contact-form email still comes only from the main site's `/api/contact` function (see `BACKEND-SETUP.md`).
+
+## Steps
+
 The site is a static Vite build plus one TypeScript serverless function (`api/contact.ts`). No PHP and no Apache rules are used.
 
 1. Push the project to GitHub/GitLab and import it in Vercel. Build command `npm run build`, output `dist` (already set in `vercel.json`).

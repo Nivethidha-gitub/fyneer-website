@@ -4,6 +4,7 @@ import { Logo } from '../Logo'
 import { SITE } from '../../config/site'
 import { SERVICES } from '../../data/services'
 import { PRODUCTS } from '../../data/products'
+import { SiteLink } from '../ui/SiteLink'
 
 const SOCIAL: { key: keyof typeof SITE.links; label: string; d: string }[] = [
   { key: 'linkedin', label: 'LinkedIn', d: 'M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.05 3.8-2.05 4.06 0 4.84 2.67 4.84 6.14V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4z' },
@@ -39,7 +40,7 @@ export function Footer() {
           <ul>
             <li><Link to="/about">About</Link></li>
             <li><Link to="/projects">Projects</Link></li>
-            {PRODUCTS.map((p) => <li key={p.slug}><Link to={`/products/${p.slug}`}>{p.name}</Link></li>)}
+            {PRODUCTS.map((p) => <li key={p.slug}><SiteLink to={`/products/${p.slug}`}>{p.name}</SiteLink></li>)}
             <li><Link to="/contact">Contact</Link></li>
           </ul>
         </nav>

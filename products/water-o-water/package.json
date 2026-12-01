@@ -1,0 +1,29 @@
+{
+  "name": "fyneer-product-water-o-water",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official website for Water'O'Water (WoW), a product of Fyneer Technologies",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.0",
+    "lucide-react": "^1.80.0",
+    "qrcode-generator": "^1.4.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

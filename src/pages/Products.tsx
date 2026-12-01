@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { PRODUCTS } from '../data/products'
+import { SiteLink } from '../components/ui/SiteLink'
 import { PageHero, CtaBand } from '../components/ui/Bits'
 import { Fit } from '../lib'
 import { FlowDash, FlowPhone, WowCustomer, WowRider } from '../components/ProductMocks'
@@ -22,7 +22,7 @@ export default function Products() {
             </div>
             <div className="prod-copy">
               <small>{wow.kind}</small><h2 style={{ fontSize: '2rem', color: 'var(--txt-l)' }}>{wow.name}</h2><p>{wow.summary}</p>
-              <Link to={`/products/${wow.slug}`} className="btn btn-dark">Explore {wow.name} <ArrowRight size={18} /></Link>
+              <SiteLink to={`/products/${wow.slug}`} className="btn btn-dark">Explore {wow.name} <ArrowRight size={18} /></SiteLink>
             </div>
           </article>
           <article className="pover">
@@ -32,7 +32,7 @@ export default function Products() {
             </div>
             <div className="prod-copy">
               <small>{flow.kind}</small><h2 style={{ fontSize: '2rem', color: 'var(--txt-l)' }}>{flow.name}</h2><p>{flow.summary}</p>
-              <Link to={`/products/${flow.slug}`} className="btn btn-dark">Explore {flow.name} <ArrowRight size={18} /></Link>
+              <SiteLink to={`/products/${flow.slug}`} className="btn btn-dark">Explore {flow.name} <ArrowRight size={18} /></SiteLink>
             </div>
           </article>
         </div>

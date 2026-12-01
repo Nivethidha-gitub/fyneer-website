@@ -3,3 +3,5 @@ dist
 .env
 .env.local
 .vercel
+
+products/*/.sitemap-urls.json

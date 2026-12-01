@@ -3,10 +3,14 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Fyneer Technologies corporate website",
+  "description": "Fyneer Technologies website, including the Water'O'Water and FyneerFlow product websites (one deployment)",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
+    "dev:wow": "npm run dev -w products/water-o-water",
+    "dev:flow": "npm run dev -w products/fyneerflow",
+    "build:main": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
+    "build:products": "npm run build -w products/water-o-water -w products/fyneerflow",
+    "build": "npm run build:main && npm run build:products && node scripts/merge-sitemap.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -30,5 +34,8 @@
     "@vitejs/plugin-react": "^4.7.0",
     "typescript": "^5.9.3",
     "vite": "^5.4.21"
-  }
+  },
+  "workspaces": [
+    "products/*"
+  ]
 }

@@ -17,7 +17,7 @@ export default function HowItWorks() {
               <div>
                 <h2 id={`${f.id}-h`}>{f.role}</h2>
                 <p className="sublead">{f.lead}</p>
-                <ol className="steps">{f.steps.map((s) => (<li key={s.t} className="rv-t"><h3>{s.t}</h3><p>{s.d}</p></li>))}</ol>
+                <ol className="steps plain-list">{f.steps.map((s) => (<li key={s.t}><strong>{s.t}.</strong> {s.d}</li>))}</ol>
               </div>
               <div className="mockbox rv-t"><Fit w={460}><M theme="light" /></Fit></div>
             </div>

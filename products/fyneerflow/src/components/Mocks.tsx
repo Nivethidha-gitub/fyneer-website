@@ -87,6 +87,20 @@ export function Reports({ theme = 'light' }: { theme?: Theme }) {
   )
 }
 
+export function Tenants({ theme = 'light' }: { theme?: Theme }) {
+  const rows: [string, string, string, boolean][] = [['Shop 1', 'Tenant A', `${R}8,000`, false], ['Shop 2', 'Tenant B', `${R}6,500`, false], ['Shop 3', 'Tenant C', `${R}7,200`, true]]
+  return (
+    <div className={`m dash ${theme}`} role="img" aria-label="Illustrative list of shops, tenants and monthly rent">
+      <Chrome />
+      <div className="dash-body">
+        <Top t="Shops and tenants" pill="1 rent due" warn />
+        <div className="ff-list">{rows.map(([sh, t, r, d]) => <p key={sh}><b>{sh}<br /><span className="ff-sub">{t} &middot; monthly rent {r}</span></b><em className={d ? 'due' : 'ok'}>{d ? 'Due' : 'Paid'}</em></p>)}</div>
+        <div className="ff-btns"><u>Add shop</u><i>Add tenant</i></div>
+      </div>
+    </div>
+  )
+}
+
 export function Admin({ theme = 'light' }: { theme?: Theme }) {
   return (
     <div className={`m dash ${theme}`} role="img" aria-label="Illustrative list of deletion requests awaiting review">
@@ -131,4 +145,4 @@ export function Phone({ theme = 'light' }: { theme?: Theme }) {
   )
 }
 
-export const MOCKS = { record: Record, admin: Admin, dash: Dash, area: Area } as const
+export const MOCKS = { record: Record, tenants: Tenants, admin: Admin, dash: Dash, area: Area } as const

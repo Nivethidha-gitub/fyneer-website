@@ -1,52 +1,184 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
+  "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/about-us", "destination": "/about/", "permanent": true },
-    { "source": "/about-us/", "destination": "/about/", "permanent": true },
-    { "source": "/contact-us", "destination": "/contact/", "permanent": true },
-    { "source": "/contact-us/", "destination": "/contact/", "permanent": true },
-    { "source": "/terms-conditions", "destination": "/terms-and-conditions/", "permanent": true },
-    { "source": "/terms-conditions/", "destination": "/terms-and-conditions/", "permanent": true },
-    { "source": "/web-app-development-services-in-chennai", "destination": "/services/web-development/", "permanent": true },
-    { "source": "/web-app-development-services-in-chennai/", "destination": "/services/web-development/", "permanent": true },
-    { "source": "/mobile-app-development-company-in-chennai", "destination": "/services/mobile-development/", "permanent": true },
-    { "source": "/mobile-app-development-company-in-chennai/", "destination": "/services/mobile-development/", "permanent": true },
-    { "source": "/progressive-web-app-development-in-chennai", "destination": "/services/pwa-development/", "permanent": true },
-    { "source": "/progressive-web-app-development-in-chennai/", "destination": "/services/pwa-development/", "permanent": true },
-    { "source": "/backend-development-services-in-chennai", "destination": "/services/backend-development/", "permanent": true },
-    { "source": "/backend-development-services-in-chennai/", "destination": "/services/backend-development/", "permanent": true },
-    { "source": "/it-support-and-services-in-chennai", "destination": "/services/it-support/", "permanent": true },
-    { "source": "/it-support-and-services-in-chennai/", "destination": "/services/it-support/", "permanent": true },
-    { "source": "/uipath-development-services-in-chennai", "destination": "/services/uipath-automation/", "permanent": true },
-    { "source": "/uipath-development-services-in-chennai/", "destination": "/services/uipath-automation/", "permanent": true },
-    { "source": "/automation-support-monitoring-in-chennai", "destination": "/services/uipath-automation/", "permanent": true },
-    { "source": "/automation-support-monitoring-in-chennai/", "destination": "/services/uipath-automation/", "permanent": true },
-    { "source": "/testimonials", "destination": "/about/", "permanent": true },
-    { "source": "/testimonials/", "destination": "/about/", "permanent": true },
-    { "source": "/blog", "destination": "/", "permanent": true },
-    { "source": "/blog/", "destination": "/", "permanent": true }
+    {
+      "source": "/about-us",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/terms-and-conditions/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions/",
+      "destination": "/terms-and-conditions/",
+      "permanent": true
+    },
+    {
+      "source": "/web-app-development-services-in-chennai",
+      "destination": "/services/web-development/",
+      "permanent": true
+    },
+    {
+      "source": "/web-app-development-services-in-chennai/",
+      "destination": "/services/web-development/",
+      "permanent": true
+    },
+    {
+      "source": "/mobile-app-development-company-in-chennai",
+      "destination": "/services/mobile-development/",
+      "permanent": true
+    },
+    {
+      "source": "/mobile-app-development-company-in-chennai/",
+      "destination": "/services/mobile-development/",
+      "permanent": true
+    },
+    {
+      "source": "/progressive-web-app-development-in-chennai",
+      "destination": "/services/pwa-development/",
+      "permanent": true
+    },
+    {
+      "source": "/progressive-web-app-development-in-chennai/",
+      "destination": "/services/pwa-development/",
+      "permanent": true
+    },
+    {
+      "source": "/backend-development-services-in-chennai",
+      "destination": "/services/backend-development/",
+      "permanent": true
+    },
+    {
+      "source": "/backend-development-services-in-chennai/",
+      "destination": "/services/backend-development/",
+      "permanent": true
+    },
+    {
+      "source": "/it-support-and-services-in-chennai",
+      "destination": "/services/it-support/",
+      "permanent": true
+    },
+    {
+      "source": "/it-support-and-services-in-chennai/",
+      "destination": "/services/it-support/",
+      "permanent": true
+    },
+    {
+      "source": "/uipath-development-services-in-chennai",
+      "destination": "/services/uipath-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/uipath-development-services-in-chennai/",
+      "destination": "/services/uipath-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/automation-support-monitoring-in-chennai",
+      "destination": "/services/uipath-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/automation-support-monitoring-in-chennai/",
+      "destination": "/services/uipath-automation/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/products/water-o-water",
+      "destination": "/products/water-o-water/index.html"
+    },
+    {
+      "source": "/products/fyneerflow",
+      "destination": "/products/fyneerflow/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
       ]
     },
     {
       "source": "/products/:product/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

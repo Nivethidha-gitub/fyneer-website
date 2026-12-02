@@ -1047,3 +1047,93 @@ main { display: block; outline: none; }
   .ffrow-vis { padding: 14px; }
 }
 .wow-vis { display: grid; place-items: center; }
+
+/* ==========================================================================
+   Light-first blue theme (overrides). Pages are bright and blue-led; one deep
+   navy band (engineering), the call-to-action band and the footer stay dark.
+   ========================================================================== */
+:root {
+  --deep: #14296b;
+  --tint: #e8f0ff;
+  --tint-2: #f2f7ff;
+  --sky: #dbe8ff;
+}
+html, body { background: #fff; }
+
+/* pale-blue sections replace the dark ones */
+.sec.dark:not(.ctaband):not(.engineering),
+.sec.graphite {
+  background: var(--tint); color: var(--txt-l);
+  --mut: var(--mut-l); --line: var(--line-l);
+  --txt-d: var(--txt-l); --mut-d: var(--mut-l); --line-d: var(--line-l);
+}
+.sec.graphite { background: var(--tint-2); }
+.sec.dark:not(.ctaband):not(.engineering) :focus-visible, .sec.graphite :focus-visible { outline-color: var(--blue); }
+.services { --prev: var(--tint-2); }
+.about { --prev: var(--tint); }
+.intro { --prev: var(--tint-2); }
+.products { --prev: var(--tint); }
+.engineering { --prev: var(--tint); }
+.ctaband { background: var(--deep); }
+
+/* header: white glass, dark text */
+.hdr::before { background: rgba(255, 255, 255, 0.86); }
+.hdr.is-scrolled, .hdr.is-open { border-color: var(--line-l); }
+
+.hdr-nav a { color: #44547a; }
+.hdr-nav a:hover, .hdr-nav a.on { color: var(--deep); }
+.menu-btn { color: var(--deep); border-color: var(--line-l); }
+.sheet { background: #fff; }
+.sheet a { color: var(--deep); border-color: var(--line-l); }
+.sheet .sheet-contact a { color: #44547a; }
+.sheet .sheet-contact svg { color: var(--blue); }
+
+/* hero and page headers: bright, blue-tinted */
+.hero { background: linear-gradient(180deg, #fff 0%, var(--tint) 100%); color: var(--deep); }
+.hero-bg { background: radial-gradient(60% 55% at 50% -8%, rgba(96, 165, 250, 0.38), transparent 72%), radial-gradient(34% 38% at 90% 70%, rgba(34, 211, 238, 0.16), transparent 70%), radial-gradient(40% 40% at 6% 60%, rgba(37, 99, 235, 0.1), transparent 70%); }
+.hero-floor { background-image: linear-gradient(rgba(37, 99, 235, 0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.12) 1px, transparent 1px); }
+.hero-grain { opacity: 0.03; mix-blend-mode: multiply; }
+.hero::after { background: linear-gradient(transparent, var(--tint-2)); }
+.hero h1 { color: var(--deep); }
+.h1-b { background: linear-gradient(90deg, #1d4ed8 0%, #2563eb 50%, #0891b2 100%); -webkit-background-clip: text; background-clip: text; }
+.hero-lead { color: #44547a; }
+.concept-note { color: #6b7ca0; }
+.trace { stroke: rgba(37, 99, 235, 0.35); }
+.phero { background: linear-gradient(180deg, #fff 0%, var(--tint) 100%); color: var(--deep); }
+.phero::after { background: linear-gradient(transparent, rgba(219, 232, 255, 0.6)); }
+.phero h1 { color: var(--deep); }
+.phero-lead { color: #44547a; }
+.phero-vis .m { box-shadow: 0 30px 60px -28px rgba(20, 41, 107, 0.35), 0 0 0 1px rgba(20, 41, 107, 0.08); }
+.nf { background: linear-gradient(180deg, #fff, var(--tint)); color: var(--deep); }
+.nf p { color: #44547a; }
+
+/* buttons that were built for dark backgrounds */
+.hero .btn-glass, .phero .btn-glass, .nf .btn-glass, .sec.light .btn-glass, .sec.white .btn-glass, .sec.dark:not(.ctaband):not(.engineering) .btn-glass { --bg: rgba(37, 99, 235, 0.09); --fg: var(--deep); }
+.crumbs ol { color: #52627e; }
+.crumbs a:hover, .crumbs [aria-current] { color: var(--deep); }
+.hdr-nav a, .dd-btn, .hdr-phone { color: #44547a; font-weight: 500; }
+.hdr-nav a:hover, .hdr-nav a.on, .hdr-nav a[aria-current='page'], .dd-btn:hover, .dd-btn.on, .dd-btn[aria-expanded='true'], .hdr-phone:hover { color: var(--deep); }
+
+/* pale sections: restore readable heading, icon and list colours */
+.ledger-head h3 { color: var(--txt-l); }
+.ledger-ico { color: var(--blue); background: #fff; }
+.sec.dark:not(.ctaband):not(.engineering) .sol-list button:hover, .sec.dark:not(.ctaband):not(.engineering) .sol-list .on { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) :focus-visible { outline-color: var(--blue); }
+.pipe-node { color: var(--blue); background: #fff; border-color: rgba(37, 99, 235, 0.35); }
+.pipe b { color: var(--txt-l); }
+.pipe-run { background: linear-gradient(90deg, transparent, var(--blue)); box-shadow: 0 0 14px rgba(37, 99, 235, 0.5); }
+.cards3 > a, .cards3 > div { background: #fff; color: var(--mut-l); border: 1px solid var(--line-l); }
+.cards3 svg { color: var(--blue); }
+.state-screen { background: var(--tint); color: var(--txt-l); }
+.net-links path { stroke: rgba(37, 99, 235, 0.22); }
+.net-node { opacity: 0.8; }
+.net-node rect { fill: #fff; stroke: rgba(37, 99, 235, 0.25); }
+.net-node circle { fill: #93a9d3; }
+.net-node .nt { fill: #33436b; } .net-node .ns { fill: #6b7ca0; }
+.net-node.on rect { fill: #fff; stroke: var(--blue); }
+.net-node.on circle { fill: var(--blue); }
+.net-node.on .nt { fill: var(--deep); } .net-node.on .ns { fill: #52627e; }
+.net-ring { stroke: rgba(37, 99, 235, 0.35); }
+.net-hubt { fill: var(--deep); stroke: var(--tint); }
+.net-pulse { fill: var(--blue); filter: none; }
+.sol-map { background: linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, #fff; border-color: var(--line-l); }

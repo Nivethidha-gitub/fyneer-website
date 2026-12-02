@@ -30,12 +30,12 @@ function Stage() {
       </svg>
       <div className="st st-iso" style={{ ['--i' as string]: 0, ['--k' as string]: 4 }}><IsoStack /></div>
       <div className="st st-console" style={{ ['--i' as string]: 1, ['--k' as string]: 10 }}>
-        <div className="tilt-l"><Fit w={720}><ConsoleMock theme="dark" /></Fit></div>
+        <div className="tilt-l"><Fit w={720}><ConsoleMock theme="light" /></Fit></div>
       </div>
       <div className="st st-api" style={{ ['--i' as string]: 3, ['--k' as string]: 14 }}><Fit w={420}><ApiMock /></Fit></div>
-      <div className="st st-phone" style={{ ['--i' as string]: 2, ['--k' as string]: 14 }}><Fit w={220}><PhoneMock theme="dark" /></Fit></div>
+      <div className="st st-phone" style={{ ['--i' as string]: 2, ['--k' as string]: 14 }}><Fit w={220}><PhoneMock theme="light" /></Fit></div>
       <div className="st st-flow" style={{ ['--i' as string]: 4, ['--k' as string]: 8 }}>
-        <div className="tilt-r"><Fit w={480}><FlowMock theme="dark" /></Fit></div>
+        <div className="tilt-r"><Fit w={480}><FlowMock theme="light" /></Fit></div>
       </div>
     </div>
   )
@@ -84,8 +84,8 @@ export function Hero() {
 
       <div className="hero-m" aria-hidden="false">
         <div className="hm-iso"><IsoStack /></div>
-        <div className="hm-console"><Fit w={720}><ConsoleMock theme="dark" /></Fit></div>
-        <div className="hm-phone"><Fit w={220}><PhoneMock theme="dark" /></Fit></div>
+        <div className="hm-console"><Fit w={720}><ConsoleMock theme="light" /></Fit></div>
+        <div className="hm-phone"><Fit w={220}><PhoneMock theme="light" /></Fit></div>
       </div>
       <p className="wrap concept-note">Interfaces shown are illustrations with sample data.</p>
     </section>

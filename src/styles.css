@@ -1137,3 +1137,38 @@ html, body { background: #fff; }
 .net-hubt { fill: var(--deep); stroke: var(--tint); }
 .net-pulse { fill: var(--blue); filter: none; }
 .sol-map { background: linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, #fff; border-color: var(--line-l); }
+
+/* ==========================================================================
+   Contact page on the light theme: the section is pale blue, so every
+   element that was written for a dark background gets a dark-on-light colour.
+   ========================================================================== */
+.contact .cp-info h2 { color: var(--deep); }
+.contact .cp-info > p { color: #44547a; }
+.contact .cp-list li { color: var(--txt-l); border-bottom-color: var(--line-l); }
+.contact .cp-list a { color: var(--txt-l); }
+.contact .cp-list a:hover { color: var(--blue); }
+.contact .cp-list svg { color: var(--blue); }
+.contact .cp-list address { color: #33436b; }
+.contact .cp-list address b { color: var(--deep); }
+.contact .cp-steps { color: #44547a; }
+.contact .cp-steps b { color: var(--deep); }
+.contact .cp-steps { border-top: 1px solid var(--line-l); padding-top: 22px; }
+
+/* form card */
+.contact .form { background: #fff; border-color: var(--line-l); box-shadow: 0 30px 60px -34px rgba(20, 41, 107, 0.35); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.contact .form label { color: var(--deep); }
+.contact .form .opt { color: var(--mut-l); }
+.contact .form input, .contact .form select, .contact .form textarea { background: #f6f9ff; color: var(--txt-l); border-color: #c5d3ea; }
+.contact .form input::placeholder, .contact .form textarea::placeholder { color: #8394b3; }
+.contact .form option { background: #fff; color: var(--txt-l); }
+.contact .form input:focus, .contact .form select:focus, .contact .form textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18); background: #fff; }
+.contact .form [aria-invalid='true'] { border-color: #dc2626; }
+.contact .form-note { color: var(--mut-l); }
+.contact .form-note a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.contact .ferr { color: #b91c1c; }
+.contact .form-summary, .contact .form-fail { color: #7f1d1d; background: #fef2f2; border-color: #fca5a5; }
+.contact .form-summary a, .contact .form-fail a { color: #b91c1c; }
+.contact .form-fail svg { color: #dc2626; }
+.contact .form-fail p { color: #7f1d1d; }
+.contact .form-done h3 { color: var(--deep); }
+.contact .form-done p { color: #44547a; }

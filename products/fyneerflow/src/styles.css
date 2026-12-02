@@ -296,3 +296,13 @@ img, svg { max-width: 100%; }
 .pbar a { color: #fff; text-decoration: none; padding: 6px 0; opacity: 0.92; } .pbar a:hover { text-decoration: underline; opacity: 1; }
 .pbar-sep { flex: 1; }
 @media (max-width: 520px) { .pbar-in { gap: 14px; } .pbar-sep { display: none; } }
+
+/* How it works: simple numbered list instead of step cards */
+.steps.plain-list { display: block; margin-top: 22px; padding-left: 1.4em; list-style: decimal; counter-reset: none; }
+.steps.plain-list li { counter-increment: none; position: static; padding: 0 0 0 4px; margin: 0 0 12px; background: none; border: 0; border-radius: 0; color: var(--mut); line-height: 1.55; }
+.steps.plain-list li::before { content: none; }
+.steps.plain-list li::marker { color: var(--ocean); font-weight: 600; }
+.steps.plain-list strong { color: var(--ink); font-weight: 600; }
+/* tighter section rhythm */
+.sec { padding: 72px 0; }
+@media (max-width: 760px) { .sec { padding: 48px 0; } }

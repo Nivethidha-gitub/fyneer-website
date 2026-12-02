@@ -18,7 +18,7 @@ export const SITE = {
     url: 'https://fyneer.com',
     homeHref: '/',
     email: 'support@fyneer.com',
-    phone: '+91 7200407409',
+    phone: '+91 7200 407 409',
     phoneHref: 'tel:+917200407409',
     address: ['NEW NO 49, KAYYEETHE MILLATH NAGAR', 'Mangadu, Sriperumbudur', 'Kanchipuram - 600122, Tamil Nadu, India'],
   },

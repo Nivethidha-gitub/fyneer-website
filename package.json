@@ -10,7 +10,7 @@
     "dev:flow": "npm run dev -w products/fyneerflow",
     "build:main": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
     "build:products": "npm run build -w products/water-o-water -w products/fyneerflow",
-    "build": "npm run build:main && npm run build:products && node scripts/merge-sitemap.mjs",
+    "build": "npm run build:main && npm run build:products && node scripts/merge-sitemap.mjs && node scripts/verify-build.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

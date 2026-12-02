@@ -24,12 +24,19 @@ export const FEATURES: Feature[] = [
 ]
 
 export interface Step { t: string; d: string }
-export const FLOWS: { id: string; role: string; lead: string; steps: Step[]; mock: 'record' | 'admin' | 'dash' | 'area' }[] = [
+export const FLOWS: { id: string; role: string; lead: string; steps: Step[]; mock: 'record' | 'tenants' | 'admin' | 'dash' | 'area' }[] = [
   { id: 'clerk', role: 'Clerks who record', lead: 'Enter income and expenses as they happen.', mock: 'record', steps: [
     { t: 'Open the Record menu', d: 'Choose income or expense.' },
     { t: 'Fill in the entry', d: 'Pick the category, the amount and the date, and add a note.' },
     { t: 'Check the budget hint', d: 'For an expense, see how much of the monthly budget is used, and confirm if it goes over.' },
     { t: 'Save and note the code', d: 'The entry gets a reference code. Fix mistakes later with a correction and a reason.' },
+  ] },
+  { id: 'tenants', role: 'Shops and tenants', lead: 'Add each shop and its tenant once, with the monthly rent they pay. Rent entries are then recorded against the right shop.', mock: 'tenants', steps: [
+    { t: 'Add a shop', d: 'Enter the shop name or number and its location in the mosque property.' },
+    { t: 'Add the tenant', d: 'Save the tenant name and contact details against that shop.' },
+    { t: 'Set the monthly rent', d: 'Enter the rent each tenant has to pay every month.' },
+    { t: 'Record each payment', d: 'When rent is received, record it against the shop. It is added to income and matched to the rent due.' },
+    { t: 'Follow what is due', d: 'Shops with unpaid rent show as overdue on the dashboard, and you can update or end a tenancy when things change.' },
   ] },
   { id: 'admin', role: 'Mosque admins', lead: 'Set up the mosque and keep the records in order.', mock: 'admin', steps: [
     { t: 'Add the mosque details', d: 'Name, address, registration numbers and letterhead.' },
@@ -59,5 +66,5 @@ export const FAQS: { q: string; a: string }[] = [
   { q: 'Can I get statements for the trustees?', a: 'Yes. There are monthly and annual income and expense reports, and a monthly statement you can download as a PDF.' },
   { q: 'How do I get access?', a: 'Use the Request a demo button or email us. We will talk through how FyneerFlow would work for your mosque and help you get started.' },
   { q: 'Who makes FyneerFlow?', a: 'FyneerFlow is a product of Fyneer Technologies, a software company based in Tamil Nadu, India.' },
-  { q: 'How can I contact support?', a: 'Email support@fyneer.com or call +91 7200407409. Our details are on the Support page.' },
+  { q: 'How can I contact support?', a: 'Email support@fyneer.com or call +91 7200 407 409. Our details are on the Support page.' },
 ]

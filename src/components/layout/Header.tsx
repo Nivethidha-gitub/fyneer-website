@@ -82,7 +82,7 @@ export function Header() {
     <header className={`hdr${scrolled ? ' is-scrolled' : ''}${menu ? ' is-open' : ''}`}>
       <a className="skip" href="#main">Skip to content</a>
       <div className="wrap hdr-in">
-        <Link to="/" className="brand" aria-label="Fyneer Technologies home" onClick={close}><Logo /></Link>
+        <Link to="/" className="brand" aria-label="Fyneer Technologies home" onClick={close}><Logo tone="on-light" /></Link>
         <nav className="hdr-nav" aria-label="Primary">
           <NavLink to="/" end className={link}>Home</NavLink>
           <NavLink to="/about" className={link}>About</NavLink>

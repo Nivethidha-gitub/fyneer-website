@@ -30,3 +30,6 @@ npm run preview    # serve dist locally
 1. Create the page in `src/pages`, add a `<Route>` in `src/App.tsx`.
 2. Add an entry to `src/data/seo.ts` (it drives titles, canonical URL, sitemap and prerendering).
 3. `npm run build`.
+
+## Theme
+The main site is light-first and blue-led: white and pale-blue sections, a bright hero, a white header. The engineering band, the call-to-action band and the footer stay deep navy. The two product sites keep their own palettes.

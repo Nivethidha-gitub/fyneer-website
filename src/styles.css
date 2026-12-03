@@ -1119,9 +1119,6 @@ html, body { background: #fff; }
 .ledger-ico { color: var(--blue); background: #fff; }
 .sec.dark:not(.ctaband):not(.engineering) .sol-list button:hover, .sec.dark:not(.ctaband):not(.engineering) .sol-list .on { color: var(--deep); }
 .sec.dark:not(.ctaband):not(.engineering) :focus-visible { outline-color: var(--blue); }
-.pipe-node { color: var(--blue); background: #fff; border-color: rgba(37, 99, 235, 0.35); }
-.pipe b { color: var(--txt-l); }
-.pipe-run { background: linear-gradient(90deg, transparent, var(--blue)); box-shadow: 0 0 14px rgba(37, 99, 235, 0.5); }
 .cards3 > a, .cards3 > div { background: #fff; color: var(--mut-l); border: 1px solid var(--line-l); }
 .cards3 svg { color: var(--blue); }
 .state-screen { background: var(--tint); color: var(--txt-l); }
@@ -1139,36 +1136,91 @@ html, body { background: #fff; }
 .sol-map { background: linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px) 0 0 / 32px 32px, #fff; border-color: var(--line-l); }
 
 /* ==========================================================================
-   Contact page on the light theme: the section is pale blue, so every
-   element that was written for a dark background gets a dark-on-light colour.
+   Visibility pass. The earlier dark theme hard-coded white text and dark fields
+   in several places; these rules give every one of them a light-theme value.
    ========================================================================== */
-.contact .cp-info h2 { color: var(--deep); }
-.contact .cp-info > p { color: #44547a; }
-.contact .cp-list li { color: var(--txt-l); border-bottom-color: var(--line-l); }
-.contact .cp-list a { color: var(--txt-l); }
-.contact .cp-list a:hover { color: var(--blue); }
-.contact .cp-list svg { color: var(--blue); }
-.contact .cp-list address { color: #33436b; }
-.contact .cp-list address b { color: var(--deep); }
-.contact .cp-steps { color: #44547a; }
-.contact .cp-steps b { color: var(--deep); }
-.contact .cp-steps { border-top: 1px solid var(--line-l); padding-top: 22px; }
+/* mobile menu */
+.sheet-group { border-bottom-color: var(--line-l); }
+.sheet-group > button { color: var(--deep); }
+.sheet-group > button svg { color: var(--blue); }
+.sheet-group ul a { color: #44547a; }
+.sheet a.btn { color: #fff; justify-content: center; border-bottom: 0; font: 600 1rem var(--f-body); letter-spacing: 0; padding: 16px 22px; }
+.sheet a.btn:hover { color: #fff; }
 
-/* form card */
-.contact .form { background: #fff; border-color: var(--line-l); box-shadow: 0 30px 60px -34px rgba(20, 41, 107, 0.35); -webkit-backdrop-filter: none; backdrop-filter: none; }
-.contact .form label { color: var(--deep); }
-.contact .form .opt { color: var(--mut-l); }
-.contact .form input, .contact .form select, .contact .form textarea { background: #f6f9ff; color: var(--txt-l); border-color: #c5d3ea; }
-.contact .form input::placeholder, .contact .form textarea::placeholder { color: #8394b3; }
-.contact .form option { background: #fff; color: var(--txt-l); }
-.contact .form input:focus, .contact .form select:focus, .contact .form textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18); background: #fff; }
-.contact .form [aria-invalid='true'] { border-color: #dc2626; }
-.contact .form-note { color: var(--mut-l); }
-.contact .form-note a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
-.contact .ferr { color: #b91c1c; }
-.contact .form-summary, .contact .form-fail { color: #7f1d1d; background: #fef2f2; border-color: #fca5a5; }
-.contact .form-summary a, .contact .form-fail a { color: #b91c1c; }
-.contact .form-fail svg { color: #dc2626; }
-.contact .form-fail p { color: #7f1d1d; }
-.contact .form-done h3 { color: var(--deep); }
-.contact .form-done p { color: #44547a; }
+/* contact section and form */
+.contact-glow { background: radial-gradient(closest-side, rgba(96, 165, 250, 0.3), transparent); }
+.contact-copy h2 { color: var(--deep); max-width: 16ch; }
+.contact-copy > p { color: #44547a; }
+.contact-list li { color: var(--txt-l); border-bottom-color: var(--line-l); }
+.contact-list svg { color: var(--blue); }
+.contact-list a { color: var(--deep); }
+.contact-list a:hover { color: var(--blue); }
+.form { background: #fff; border: 1px solid var(--line-l); box-shadow: 0 24px 60px -30px rgba(20, 41, 107, 0.35); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.form label { color: var(--deep); }
+.form label .opt { color: #52627e; font-weight: 400; }
+.form input, .form select, .form textarea { background: #f6f9ff; color: var(--txt-l); border-color: #c6d4ee; }
+.form input::placeholder, .form textarea::placeholder { color: #7a8aa8; }
+.form option { background: #fff; color: var(--txt-l); }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18); background: #fff; }
+.form-note { color: #52627e; }
+.form-done p { color: #44547a; }
+.form-done h3 { color: var(--deep); }
+.form [aria-invalid='true'] { border-color: #dc2626; }
+.form-summary, .form-fail { background: #fef2f2; border-color: #fca5a5; color: #7f1d1d; }
+.form-fail svg { color: #dc2626; }
+.form-fail p { color: #7f1d1d; }
+.form-summary a, .form-fail a { color: #991b1b; }
+
+/* readable text inside the pale-blue sections (process, benefits, labels) */
+.sec.dark:not(.ctaband):not(.engineering) .steps h3,
+.sec.dark:not(.ctaband):not(.engineering) .step-out b { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .steps li p,
+.sec.dark:not(.ctaband):not(.engineering) .step-out small { color: #44547a; }
+.sec.dark:not(.ctaband):not(.engineering) .steps-line { background: rgba(37, 99, 235, 0.2); }
+.sec.dark:not(.ctaband):not(.engineering) .step-node { background: #fff; color: var(--deep); border-color: rgba(37, 99, 235, 0.45); }
+.sec.dark:not(.ctaband):not(.engineering) .steps.in .step-node { background: var(--blue); color: #fff; }
+.sec.dark:not(.ctaband):not(.engineering) .step-out { background: rgba(37, 99, 235, 0.07); border-left-color: var(--blue); }
+.sec.dark:not(.ctaband):not(.engineering) .ben li { color: var(--txt-l); border-top-color: var(--line-l); }
+.sec.dark:not(.ctaband):not(.engineering) .ben svg { color: var(--blue); }
+.sec.dark:not(.ctaband):not(.engineering) .sol-t { color: #5b6d92; }
+.sec.dark:not(.ctaband):not(.engineering) .sol-list .on .sol-t, .sec.dark:not(.ctaband):not(.engineering) .sol-list button:hover .sol-t { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .badge, .phero .badge, .sec.light .badge, .sec.white .badge { color: #1d4ed8; background: rgba(37, 99, 235, 0.08); border-color: rgba(37, 99, 235, 0.35); }
+.sec.dark:not(.ctaband):not(.engineering) .pipe b { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .pipe-node { color: var(--blue); background: #fff; border-color: rgba(37, 99, 235, 0.35); }
+/* mock-up labels that sat on a pale card */
+.m .ord b, .m b { color: inherit; }
+
+/* contact page details and service approach list */
+.cp-info h2 { color: var(--deep); }
+.cp-info > p { color: #44547a; }
+.cp-list li { color: var(--txt-l); border-bottom-color: var(--line-l); }
+.cp-list svg { color: var(--blue); }
+.cp-list a { color: var(--deep); }
+.cp-list a:hover { color: var(--blue); }
+.cp-steps { color: #44547a; }
+.cp-steps b { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .ap h3 { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .ap li p { color: #44547a; }
+.sec.dark:not(.ctaband):not(.engineering) .ap li { border-color: var(--line-l); }
+.sec.dark:not(.ctaband):not(.engineering) .split-head h2 { color: var(--deep); }
+.sec.dark:not(.ctaband):not(.engineering) .split-head p { color: #44547a; }
+/* small warning and sample labels */
+.m .warn, .m em.due { color: #c2410c; }
+.badge { white-space: nowrap; }
+.sec.dark:not(.ctaband):not(.engineering) .ap li::before { background: #fff; color: var(--blue); border-color: rgba(37, 99, 235, 0.45); }
+.sec.dark:not(.ctaband):not(.engineering) .ap::before { background: linear-gradient(90deg, rgba(37, 99, 235, 0.5), rgba(37, 99, 235, 0.08)); }
+
+/* label chips and mock text */
+.badge, .sec .badge, .phero .badge, .sec.dark:not(.ctaband):not(.engineering) .badge { background: #fff; color: #1d4ed8; border-color: #93b4f5; }
+.m.light { --m-mut: #4a5a78; }
+@media (max-width: 360px) {
+  .hdr-in { gap: 8px; }
+  .hdr-cta { gap: 6px; }
+  .menu-btn { width: 40px; height: 40px; }
+  .logo-word { font-size: 1rem; }
+}
+
+/* scaled mock-ups must shrink to their card, never push it wider */
+.fit { min-width: 0; max-width: 100%; }
+.pj-vis, .proj-vis { grid-template-columns: minmax(0, 1fr); }
+.pj-vis > *, .proj-vis > * { min-width: 0; }

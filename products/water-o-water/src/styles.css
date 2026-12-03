@@ -236,3 +236,5 @@ img, svg { max-width: 100%; }
 .pbar a { color: #fff; text-decoration: none; padding: 6px 0; opacity: 0.92; } .pbar a:hover { text-decoration: underline; opacity: 1; }
 .pbar-sep { flex: 1; }
 @media (max-width: 520px) { .pbar-in { gap: 14px; } .pbar-sep { display: none; } }
+@media (max-width: 520px) { .pbar-in { gap: 10px 16px; } .pbar a { padding: 3px 0; font-size: 0.82rem; } }
+@media (max-width: 520px) { .hero-vis { overflow: hidden; } .hv > *, .hv-phone > * { width: 100% !important; max-width: 100%; } .hv { width: 190px; } .hv-phone { width: 190px; } }

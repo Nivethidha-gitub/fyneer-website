@@ -32,3 +32,9 @@ Tested on the combined `dist/` served like Vercel (folder index pages, 404.html)
 - Sitemap lists 33 URLs (main site plus both products); canonical, Open Graph and JSON-LD use the `fyneer.com/products/...` addresses.
 - No PHP files or PHP code anywhere.
 Not tested: the real Vercel deployment and domain.
+
+## Responsive and visibility pass (latest)
+- Root cause of hidden text: the light theme change left white text and dark form fields in the contact page, the mobile menu, the process and approach steps, benefit lists and some labels. Each now has a light-theme colour.
+- Root cause of clipped mock-ups on phones: a grid card let a scaled mock-up keep its full design width. Fixed with `min-width: 0` and a one-column grid.
+- All 33 routes were loaded at 320, 390, 768, 1024 and 1440 px wide: no horizontal scroll and no console errors.
+- Remaining low-contrast notes come from decorative sample mock-ups only.

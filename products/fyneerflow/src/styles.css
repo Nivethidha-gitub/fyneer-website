@@ -306,3 +306,9 @@ img, svg { max-width: 100%; }
 /* tighter section rhythm */
 .sec { padding: 72px 0; }
 @media (max-width: 760px) { .sec { padding: 48px 0; } }
+
+/* orange used as text on light cards: darker shade for contrast */
+.ff-stats div:last-child em, .ff-warn b, .ff-list em.due { color: #C2410C; }
+.m.dark .ff-stats div:last-child em, .m.dark .ff-warn b, .m.dark .ff-list em.due { color: #FF7A4D; }
+@media (max-width: 520px) { .pbar-in { gap: 10px 16px; } .pbar a { padding: 3px 0; font-size: 0.82rem; } }
+@media (max-width: 520px) { .hero-vis { overflow: hidden; } .hv > *, .hv-phone > * { width: 100% !important; max-width: 100%; } .hv { width: 190px; } .hv-phone { width: 190px; } }
